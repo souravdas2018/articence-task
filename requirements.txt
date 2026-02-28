@@ -1,0 +1,9 @@
+flask
+flask-sqlalchemy
+sqlalchemy
+celery
+redis
+requests
+werkzeug
+python-dotenv
+psycopg2-binary
